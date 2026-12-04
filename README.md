@@ -1,6 +1,6 @@
 # ACO Path Planning Study (ACO vs MAACO)
 
-A small study of Ant Colony Optimisation for path planning, written for an M.Tech swarm-robotics course (2025), with a working ACO implementation and notes on the Modified Adaptive ACO (MAACO) heuristic.
+A small study of Ant Colony Optimisation for path planning, done during my M.Tech (May 2025), with a working ACO implementation and notes on the Modified Adaptive ACO (MAACO) heuristic.
 
 ## What is here
 
@@ -29,7 +29,7 @@ MAACO replaces the distance-only heuristic `η = 1/d_ij` with one that also look
 h = h_max − (h_max − h_min) · exp(−k · d_jt / d_st)
 ```
 
-where `d_sj` is the distance from the start to candidate node j, `d_jt` from j to the target, and `c(i)` the number of turns so far. My first MAACO notebook was lost to a file corruption and will be re-implemented.
+where `d_sj` is the distance from the start to candidate node j, `d_jt` from j to the target, and `c(i)` the number of turns so far. My MAACO notebook from May 2025 is corrupted (indentation lost), so MAACO needs to be re-implemented.
 
 ## Limitations and next steps
 
