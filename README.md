@@ -1,5 +1,7 @@
 # ACO Path Planning Study (ACO vs MAACO)
 
+[![tests](https://github.com/Shritej1104/Swarm-flocking/actions/workflows/tests.yml/badge.svg)](https://github.com/Shritej1104/Swarm-flocking/actions/workflows/tests.yml)
+
 *(Repository: `Swarm-flocking` — swarm-robotics path-planning work.)*
 
 A small study of Ant Colony Optimisation for path planning, done during my M.Tech (May 2025), with a working ACO implementation and notes on the Modified Adaptive ACO (MAACO) heuristic.
@@ -38,3 +40,7 @@ where `d_sj` is the distance from the start to candidate node j, `d_jt` from j t
 - The example is a 5-node tour problem, not yet robot path planning on a map.
 - Next: a 2-D occupancy grid with obstacles, start and goal cells; compare ACO, MAACO, A* and Dijkstra on path length, number of turns, runtime and convergence over 20+ random maps.
 - Bug fixed in December 2026: the ant loop reused the global name `m` (`for m in range(m)`), which raised `UnboundLocalError`.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
