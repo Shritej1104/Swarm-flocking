@@ -1,5 +1,7 @@
 # ACO Path Planning Study (ACO vs MAACO)
 
+*(Repository: `Swarm-flocking` — swarm-robotics path-planning work.)*
+
 A small study of Ant Colony Optimisation for path planning, done during my M.Tech (May 2025), with a working ACO implementation and notes on the Modified Adaptive ACO (MAACO) heuristic.
 
 ## What is here
